@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="blue_background">#1E90FF</color>
+    <color name="orange">#FFA500</color>
+    <color name="gray">#D3D3D3</color>
+
+    <color name="colorPrimary">#3F51B5</color>      <!-- Biru tua -->
+    <color name="colorPrimaryDark">#303F9F</color>  <!-- Biru lebih gelap -->
+    <color name="colorAccent">#FF4081</color>       <!-- Pink accent -->
+
+    <!-- Warna Background -->
+    <color name="backgroundLight">#F6F9FF</color>   <!-- Background lembut -->
+
+    <!-- Warna teks -->
+    <color name="textPrimary">#000000</color>       <!-- Hitam -->
+    <color name="textSecondary">#9E9E9E</color>     <!-- Abu terang -->
+
+    <!-- Warna tombol -->
+    <color name="buttonStroke">#DDDDDD</color>      <!-- Border abu -->
+    <color name="buttonBackground">#FFFFFF</color>
+
+    <color name="leanku">#1976d2</color>
+</resources>

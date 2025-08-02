@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "326259373350",
+    "project_id": "leaku-15726",
+    "storage_bucket": "leaku-15726.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:326259373350:android:75f5f002f9b6a5d836fde7",
+        "android_client_info": {
+          "package_name": "com.example.loginleaku"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "326259373350-dsqa9g32r3b99hv589tuebrslh7p3qm3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.loginleaku",
+            "certificate_hash": "4b681f5a882a4ca8af7b46e4a34ccf600b7bb034"
+          }
+        },
+        {
+          "client_id": "326259373350-ph98pk6f8ti22a5i9f5bcqp9952e455m.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3pHvJbmQekYJfbQhASehPckxOFRTuWEU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "326259373350-ph98pk6f8ti22a5i9f5bcqp9952e455m.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
